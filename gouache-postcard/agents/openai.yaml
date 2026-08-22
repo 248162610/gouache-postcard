@@ -1,0 +1,8 @@
+interface:
+  display_name: "Gouache Postcard"
+  short_description: "Create premium watercolor postcard posters from photos."
+  default_prompt: "Use $gouache-postcard to turn this photo into a premium watercolor postcard poster."
+  brand_color: "#C47C59"
+
+policy:
+  allow_implicit_invocation: true
